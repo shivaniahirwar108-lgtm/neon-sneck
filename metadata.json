@@ -1,0 +1,6 @@
+{
+  "name": "Mosquito Tap",
+  "description": "A fast-paced 30-second mosquito tapping arcade game on a 3 by 3 grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
